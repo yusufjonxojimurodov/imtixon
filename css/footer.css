@@ -1,0 +1,13 @@
+.footer-list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.footer-list li {
+    color: white;
+}
+
+footer {
+    background-color: #222222;
+}

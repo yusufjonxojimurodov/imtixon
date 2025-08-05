@@ -1,0 +1,56 @@
+.section1 {
+    background-image: url('/img/image\ 4\ \(1\).png');
+    width: 100%;
+    height: 533px;
+    opacity: 1;
+    top: 98px;
+    background-size: cover;
+}
+
+.section-wrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    flex-wrap: wrap;
+    width: 500px;
+    height: 178.20468139648438px;
+    opacity: 1;
+    top: 235.8px;
+    left: 170px;
+    border-radius: 8px;
+    flex-direction: column;
+    gap: 48px;
+
+}
+
+.section-wrapper h1 {
+    font-size: 36px;
+    color: white;
+    width: 550px;
+    height: 82.29444122314453px;
+    opacity: 1;
+    top: 235.8px;
+    left: 170px;
+
+}
+
+.dadBox {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.section-btn {
+    width: 189px;
+    height: 47px;
+    opacity: 1;
+    border-radius: 8px;
+    padding-top: 12px;
+    padding-right: 24px;
+    padding-bottom: 12px;
+    padding-left: 24px;
+    color: white;
+    background-color: #DE2E54;
+    border: 2px solid #DE2E54;
+    font-size: 15px;
+}
